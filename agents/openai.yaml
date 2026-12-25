@@ -1,0 +1,7 @@
+interface:
+  display_name: "TY Drawing QA"
+  short_description: "校核建筑图纸、Blender/IFC 模型与 SketchUp 转换结果"
+  default_prompt: "Use $ty-drawing-qa to inspect the project drawings and model, find traceable quality issues, and produce evidence-backed QA records."
+
+policy:
+  allow_implicit_invocation: true
